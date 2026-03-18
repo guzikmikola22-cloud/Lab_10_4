@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\Lab_10_4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9DAE7B4-03AD-4210-A986-3487CB3321D8}|Lab_10_4\\Lab_10_4.vcxproj|C:\\Student\\Lab_10_4\\Lab_10_4\\Lab_10_4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E9DAE7B4-03AD-4210-A986-3487CB3321D8}|Lab_10_4\\Lab_10_4.vcxproj|solutionrelative:Lab_10_4\\Lab_10_4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BC7BCEA-AE35-E1F0-1135-A8A80E0B9A9D}|UnitTest_10_4\\UnitTest_10_4.vcxproj|C:\\Student\\Lab_10_4\\UnitTest_10_4\\UnitTest_10_4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1BC7BCEA-AE35-E1F0-1135-A8A80E0B9A9D}|UnitTest_10_4\\UnitTest_10_4.vcxproj|solutionrelative:UnitTest_10_4\\UnitTest_10_4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest_10_4.cpp",
+              "DocumentMoniker": "C:\\Student\\Lab_10_4\\UnitTest_10_4\\UnitTest_10_4.cpp",
+              "RelativeDocumentMoniker": "UnitTest_10_4\\UnitTest_10_4.cpp",
+              "ToolTip": "C:\\Student\\Lab_10_4\\UnitTest_10_4\\UnitTest_10_4.cpp",
+              "RelativeToolTip": "UnitTest_10_4\\UnitTest_10_4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-18T18:42:45.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab_10_4.cpp",
+              "DocumentMoniker": "C:\\Student\\Lab_10_4\\Lab_10_4\\Lab_10_4.cpp",
+              "RelativeDocumentMoniker": "Lab_10_4\\Lab_10_4.cpp",
+              "ToolTip": "C:\\Student\\Lab_10_4\\Lab_10_4\\Lab_10_4.cpp",
+              "RelativeToolTip": "Lab_10_4\\Lab_10_4.cpp",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAQwMsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-18T18:32:34.067Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
